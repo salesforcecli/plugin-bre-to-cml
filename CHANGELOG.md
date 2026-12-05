@@ -1,3 +1,9 @@
+## [1.3.16](https://github.com/salesforcecli/plugin-bre-to-cml/compare/1.3.15...1.3.16) (2026-12-05)
+
+### Bug Fixes
+
+- **deps:** bump ws from 8.21.0 to 8.23.1 ([9e9a468](https://github.com/salesforcecli/plugin-bre-to-cml/commit/9e9a4685f454d0dbb33276cdcf0a25366cf8f371))
+
 ## [1.3.15](https://github.com/salesforcecli/plugin-bre-to-cml/compare/1.3.14...1.3.15) (2026-11-15)
 
 ### Bug Fixes
