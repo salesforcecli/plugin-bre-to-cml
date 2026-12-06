@@ -1,3 +1,9 @@
+## [1.3.17](https://github.com/salesforcecli/plugin-bre-to-cml/compare/1.3.16...1.3.17) (2026-12-06)
+
+### Bug Fixes
+
+- **deps:** bump websocket-driver from 0.7.5 to 0.8.3 ([3b19910](https://github.com/salesforcecli/plugin-bre-to-cml/commit/3b19910481c23aa3bdcfee7345e1efeed4806434))
+
 ## [1.3.16](https://github.com/salesforcecli/plugin-bre-to-cml/compare/1.3.15...1.3.16) (2026-12-05)
 
 ### Bug Fixes
