@@ -1,3 +1,9 @@
+## [1.3.18](https://github.com/salesforcecli/plugin-bre-to-cml/compare/1.3.17...1.3.18) (2026-12-06)
+
+### Bug Fixes
+
+- **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([cbf9bf3](https://github.com/salesforcecli/plugin-bre-to-cml/commit/cbf9bf3181d5b1c9d3b4641547d24c9d8bb244c4))
+
 ## [1.3.17](https://github.com/salesforcecli/plugin-bre-to-cml/compare/1.3.16...1.3.17) (2026-12-06)
 
 ### Bug Fixes
