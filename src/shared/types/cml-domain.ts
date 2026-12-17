@@ -83,7 +83,7 @@ export class CmlDomain {
     } else if (this.isDomainOfDateValues) {
       return this.#domainValues.map((d) => formatToCmlDate(d as Date)).join(', ');
     } else if (this.isDomainOfStringValues || this.isDomainOfNumbers) {
-      return this.#domainValues.join(', ');
+      return (this.#domainValues as Array<string | number>).join(', ');
     } else if (this.isDomainOfIntervals) {
       return this.#domainValues
         .map((v) => {
@@ -101,7 +101,7 @@ export class CmlDomain {
     if (this.isDomainOfDateValues) {
       return this.#domainValues.map((d) => formatToDisplayDate(d as Date)).join(', ');
     } else if (this.isDomainOfStringValues || this.isDomainOfNumbers) {
-      return this.#domainValues.join(', ');
+      return (this.#domainValues as Array<string | number>).join(', ');
     } else if (this.isDomainOfIntervals) {
       return this.#domainValues
         .map((v) => {

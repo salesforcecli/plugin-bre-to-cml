@@ -96,7 +96,9 @@ function chunk<T>(items: readonly T[], size: number): T[][] {
 }
 
 const asString = (value: unknown): string | null =>
-  value == null ? null : typeof value === 'string' ? value : String(value);
+  // Preserve the existing coercion of non-null Salesforce field values.
+  // eslint-disable-next-line @typescript-eslint/no-base-to-string
+  value == null ? null : String(value);
 
 /** Groups updates by sObject, in the order the apply must issue them. */
 function groupBySobject(updates: RecordUpdate[]): Array<[RecordUpdate['sobject'], RecordUpdate[]]> {

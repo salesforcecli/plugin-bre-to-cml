@@ -27,7 +27,7 @@ const extractTypesMapUsingRegex = async (resultPath: string): Promise<Map<string
     'type\\s+(?<typeName>\\w+)(?:\\s*:\\s*(?<parentType>\\w+))?\\s*(?:\\{(?<typeBody>[^}]*)\\}|;)\\s*',
     'gm'
   );
-  let regexResult: RegExpExecArray | null = null;
+  let regexResult: RegExpExecArray | null;
   while ((regexResult = typeRegex.exec(resultCml)) !== null) {
     const groups = regexResult.groups!;
     typesMap.set(

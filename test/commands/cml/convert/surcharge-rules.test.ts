@@ -157,6 +157,7 @@ describe('cml convert surcharge-rules', () => {
     sfCommandStubs.warn
       .getCalls()
       .flatMap((c) => c.args)
+      .map(String)
       .join('\n');
 
   it('errors clearly when no existing ConstraintModel is found (merge has nothing to merge into)', async () => {

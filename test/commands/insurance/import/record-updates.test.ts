@@ -103,7 +103,7 @@ describe('insurance import record-updates', () => {
       // cannot tell a correct re-read from one that queried the wrong records, or none.
       const requestedIds = new Set([...soql.matchAll(/'([a-zA-Z0-9]{15,18})'/g)].map((m) => m[1]));
       const matching = (records: OrgRecord[]): OrgRecord[] =>
-        records.filter((r) => requestedIds.has(String(r.Id ?? '')));
+        records.filter((r) => typeof r.Id === 'string' && requestedIds.has(r.Id));
 
       // The post-apply verification is the only query that selects RuleKey.
       if (soql.includes('RuleKey')) return Promise.resolve({ records: matching(opts.verification ?? []) });
@@ -154,6 +154,7 @@ describe('insurance import record-updates', () => {
     sfCommandStubs.warn
       .getCalls()
       .flatMap((c) => c.args)
+      .map(String)
       .join('\n');
 
   /**
