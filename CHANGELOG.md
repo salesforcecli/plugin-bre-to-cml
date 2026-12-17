@@ -1,3 +1,9 @@
+## [1.3.19](https://github.com/salesforcecli/plugin-bre-to-cml/compare/1.3.18...1.3.19) (2026-12-17)
+
+### Bug Fixes
+
+- **deps:** bump semver from 5.7.2 to 5.7.3 ([f079683](https://github.com/salesforcecli/plugin-bre-to-cml/commit/f079683f72d0e6eb12e3be3fee97ba68656c444f))
+
 ## [1.3.18](https://github.com/salesforcecli/plugin-bre-to-cml/compare/1.3.17...1.3.18) (2026-12-06)
 
 ### Bug Fixes
