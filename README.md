@@ -178,6 +178,8 @@ EXAMPLES
   $ sf cml convert prod-cfg-rules --pcr-file data/ProductConfigurationRules.json --cml-api MY_TEST --workspace-dir data --target-org breMigOrg
 ```
 
+_See code: [src/commands/cml/convert/prod-cfg-rules.ts](https://github.com/salesforcecli/plugin-bre-to-cml/blob/1.3.20/src/commands/cml/convert/prod-cfg-rules.ts)_
+
 ## `sf cml convert surcharge-rules`
 
 Converts BRE-based Product Surcharge dynamic rules to CML eligibility constraints.
@@ -229,6 +231,8 @@ EXAMPLES
   $ sf cml convert surcharge-rules --cml-api SURCHARGE_CML --surcharge-file path/to/surcharges.json --workspace-dir data --target-org myOrg
 ```
 
+_See code: [src/commands/cml/convert/surcharge-rules.ts](https://github.com/salesforcecli/plugin-bre-to-cml/blob/1.3.20/src/commands/cml/convert/surcharge-rules.ts)_
+
 ## `sf cml convert underwriting-rules`
 
 Converts BRE-based Insurance Underwriting dynamic rules to CML eligibility constraints.
@@ -272,6 +276,8 @@ EXAMPLES
   $ sf cml convert underwriting-rules --cml-api UW_CML --uw-file data/underwriting.json --workspace-dir data --target-org myOrg
 ```
 
+_See code: [src/commands/cml/convert/underwriting-rules.ts](https://github.com/salesforcecli/plugin-bre-to-cml/blob/1.3.20/src/commands/cml/convert/underwriting-rules.ts)_
+
 ## `sf cml import as-expression-set`
 
 Imports CML and associations to the target org
@@ -306,6 +312,8 @@ DESCRIPTION
 EXAMPLES
   $ sf cml import as-expression-set --cml-api MY_TEST --context-definition PricingTransactionCD2 --workspace-dir data --target-org tgtOrg
 ```
+
+_See code: [src/commands/cml/import/as-expression-set.ts](https://github.com/salesforcecli/plugin-bre-to-cml/blob/1.3.20/src/commands/cml/import/as-expression-set.ts)_
 
 ## `sf insurance import record-updates`
 
@@ -364,5 +372,7 @@ EXAMPLES
 
     $ sf insurance import record-updates --file data/UW_CML_UnderwritingUpdate.json --target-org myOrg --no-prompt
 ```
+
+_See code: [src/commands/insurance/import/record-updates.ts](https://github.com/salesforcecli/plugin-bre-to-cml/blob/1.3.20/src/commands/insurance/import/record-updates.ts)_
 
 <!-- commandsstop -->

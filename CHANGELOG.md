@@ -1,3 +1,9 @@
+## [1.3.20](https://github.com/salesforcecli/plugin-bre-to-cml/compare/1.3.19...1.3.20) (2026-12-18)
+
+### Bug Fixes
+
+- migrate npm releases to trusted publishing ([93e5f69](https://github.com/salesforcecli/plugin-bre-to-cml/commit/93e5f698ee2600f3338b4514035cdbd33beef9fa))
+
 ## [1.3.19](https://github.com/salesforcecli/plugin-bre-to-cml/compare/1.3.18...1.3.19) (2026-12-17)
 
 ### Bug Fixes
