@@ -13,9 +13,6 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-/* eslint-disable sf-plugin/command-summary, sf-plugin/command-example, sf-plugin/no-hardcoded-messages-commands */
-// This file is a shared abstract base, not a user-invocable command, so the
-// command-shape lint rules do not apply.
 import * as fs from 'node:fs/promises';
 import * as path from 'node:path';
 import { SfCommand, Flags } from '@salesforce/sf-plugins-core';
@@ -263,7 +260,7 @@ export abstract class InsuranceRuleConvertCommand<R extends RuleRecord> extends 
       try {
         parsed = JSON.parse(contents);
       } catch (e) {
-        throw new Error(`${inputFile}: not valid JSON (${(e as Error).message})`);
+        throw new Error(`${inputFile}: not valid JSON (${(e as Error).message})`, { cause: e });
       }
       // [Fix #6] The file is operator-supplied input that drives ProductPath splits, SOQL id
       // resolution, and rule-key derivation. A non-array root, or records with missing/non-string

@@ -257,7 +257,7 @@ function addParentAttrRefAndGetDeclaration(
   declaration: string,
   criteriaConstraints: CmlConstraint[]
 ): string {
-  if (parentTargetType && parentTargetType.containsConstraints(criteriaConstraints)) {
+  if (parentTargetType?.containsConstraints(criteriaConstraints)) {
     const parentCstAttr = new CmlAttribute(
       null,
       criteriaConstraints.map(({ name }) => name).join('_') + '_value',

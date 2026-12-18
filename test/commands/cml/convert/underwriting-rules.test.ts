@@ -226,6 +226,7 @@ describe('cml convert underwriting-rules', () => {
     sfCommandStubs.warn
       .getCalls()
       .flatMap((c) => c.args)
+      .map(String)
       .join('\n');
 
   const logOutput = (): string =>
