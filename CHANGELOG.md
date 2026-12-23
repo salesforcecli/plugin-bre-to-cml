@@ -1,3 +1,9 @@
+## [1.3.21](https://github.com/salesforcecli/plugin-bre-to-cml/compare/1.3.20...1.3.21) (2026-12-23)
+
+### Bug Fixes
+
+- **deps:** bump es-toolkit from 1.52.0 to 1.54.0 ([18a6946](https://github.com/salesforcecli/plugin-bre-to-cml/commit/18a69469f28fd3e7f05c8031732c6bd30d8e9d07))
+
 ## [1.3.20](https://github.com/salesforcecli/plugin-bre-to-cml/compare/1.3.19...1.3.20) (2026-12-18)
 
 ### Bug Fixes
