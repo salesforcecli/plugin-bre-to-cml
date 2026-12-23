@@ -1,3 +1,9 @@
+## [1.3.22](https://github.com/salesforcecli/plugin-bre-to-cml/compare/1.3.21...1.3.22) (2026-12-23)
+
+### Bug Fixes
+
+- **deps:** bump http-cache-semantics from 4.2.0 to 4.3.0 ([58f62e1](https://github.com/salesforcecli/plugin-bre-to-cml/commit/58f62e1fbcccd0ed402816f62491f3e6b68f0a27))
+
 ## [1.3.21](https://github.com/salesforcecli/plugin-bre-to-cml/compare/1.3.20...1.3.21) (2026-12-23)
 
 ### Bug Fixes
